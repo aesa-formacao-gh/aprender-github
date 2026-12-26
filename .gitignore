@@ -1,0 +1,17 @@
+# Ficheiros do sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editores
+.vscode/
+.idea/
+
+# Ficheiros temporários e de teste
+*.log
+*.tmp
+tmp/
+
+# Dados que nunca devem ser publicados
+.env
+*.env
